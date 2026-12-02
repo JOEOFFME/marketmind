@@ -52,6 +52,8 @@ Answer + success score + interactive map
 
 ---
 
+![Reported model comparison](assets/model-comparison.svg)
+
 ## Model performance
 
 Regression target: `success_score` (0–100), derived from Google ratings and review volume.
